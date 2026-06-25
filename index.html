@@ -1,0 +1,472 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Caldera project</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header>
+      <div class="top-section">
+        <div class="logo-container">
+          <img src="./assets/caldera logo.png" alt="logo" />
+        </div>
+        <div class="search">
+          <div class="search-wrapper">
+            <input
+              type="search"
+              placeholder="Search Caldera..."
+              class="search-input"
+            />
+            <button type="submit" class="search-icon-btn">
+              <i
+                class="fa-solid fa-magnifying-glass fa-2xl"
+                style="color: rgb(243, 243, 245)"
+              ></i>
+            </button>
+          </div>
+          <div class="call-action">
+            <h4>
+              Give us a call
+              <i class="fa-solid fa-phone" style="color: rgb(255, 104, 17)"></i>
+              610-921-1119
+            </h4>
+          </div>
+          <div class="bars">
+            <button class="bar-btn">
+              <i
+                class="fa-solid fa-bars fa-xl"
+                style="color: rgb(240, 232, 229)"
+              ></i>
+            </button>
+          </div>
+        </div>
+      </div>
+      <nav class="main-nav">
+        <ul class="nav-menu">
+          <li class="dropdown">
+            <a href="#"
+              >Services
+              <i
+                class="fa-solid fa-chevron-down fa-xs"
+                style="color: rgb(24, 22, 22)"
+              ></i
+            ></a>
+            <div class="dropdown-menu">
+              <div class="dropdown-column">
+                <a href="#">Custom Laser Cutting Services</a>
+                <a href="#">Custom Welding and Fabrication Services</a>
+                <a href="#">Custom Metal Stamping Services</a>
+                <a href="#">Sheet Metal Bending and Forming Services</a>
+                <a href="#">Custom CNC Machining Services</a>
+              </div>
+              <div class="dropdown-column">
+                <a href="#">Value Added processing</a>
+                <a href="#">Metal Tube Bending Services</a>
+                <a href="#">CNC Turret Punching</a>
+                <a href="#">Automated Robotic Welding Services</a>
+                <a href="#">Saw Cutting Services</a>
+                <a href="#">Powder Coating Services</a>
+                <a href="#">Value Engineering</a>
+              </div>
+            </div>
+          </li>
+          <li class="dropdown">
+            <a href="#"
+              >industries
+              <i
+                class="fa-solid fa-chevron-down fa-xs"
+                style="color: rgb(24, 22, 22)"
+              ></i
+            ></a>
+            <div class="dropdown-menu1">
+              <div class="dropdown-column">
+                <a href="#">Aerospace</a>
+                <a href="#">Agricultural Equipment</a>
+                <a href="#">Alternative Equipment</a>
+                <a href="#">Automotive</a>
+                <a href="#">Chemicals & Materials</a>
+                <a href="#">Communication and Data Storage</a>
+                <a href="#">Construction</a>
+              </div>
+              <div class="dropdown-column">
+                <a href="#">Consumer Product Components</a>
+                <a href="#">Energy (Alternative, Oil and Gas}</a>
+                <a href="#">Engine and Power Generation</a>
+                <a href="#">Food Processing</a>
+                <a href="#">Fracking</a>
+                <a href="#">Medical Furniture & Equipment</a>
+                <a href="#">Military & Defense</a>
+              </div>
+              <div class="dropdown-column">
+                <a href="#">OEM</a>
+                <a href="#">Recreational Vehicle Parts</a>
+                <a href="#">Shipping & Transportation</a>
+                <a href="#">Spa Furniture & Equipment</a>
+                <a href="#">Telecommunication</a>
+                <a href="#">Transportation (air, land and sea)</a>
+              </div>
+            </div>
+          </li>
+          <li class="dropdown">
+            <a href="#"
+              >About Caldera
+              <i
+                class="fa-solid fa-chevron-down fa-xs"
+                style="color: rgb(24, 22, 22)"
+              ></i
+            ></a>
+            <div class="dropdown-menu2">
+              <div class="dropdown-column">
+                <a href="#">Quality Assurance</a>
+                <a href="#">Materials</a>
+                <a href="#">Assembly & packaging</a>
+                <a href="#">Testimonials</a>
+                <a href="#">Careers</a>
+              </div>
+            </div>
+          </li>
+          <li class="dropdown">
+            <a href="#"
+              >Facilities
+              <i
+                class="fa-solid fa-chevron-down fa-xs"
+                style="color: rgb(24, 22, 22)"
+              ></i
+            ></a>
+            <div class="dropdown-menu2">
+              <div class="dropdown-column">
+                <a href="#">Reading, PA</a>
+                <a href="#">Westminister, MD</a>
+              </div>
+            </div>
+          </li>
+          <li class="dropdown">
+            <a href="#"
+              >Resources
+              <i
+                class="fa-solid fa-chevron-down fa-xs"
+                style="color: rgb(24, 22, 22)"
+              ></i
+            ></a>
+            <div class="dropdown-menu2">
+              <div class="dropdown-column">
+                <a href="#">Case Studies</a>
+                <a href="#">Blog</a>
+                <a href="#">FAQs</a>
+              </div>
+            </div>
+          </li>
+          <li class="dropdown">
+            <a href="#"
+              >Storage Solutions
+              <i
+                class="fa-solid fa-chevron-down fa-xs"
+                style="color: rgb(24, 22, 22)"
+              ></i
+            ></a>
+            <div class="dropdown-menu3">
+              <div class="dropdown-column main-column">
+                <a href="#" class="has-submenu" id="rack-submenu"
+                  >Custom Rack Solutions
+                  <i
+                    class="fa-solid fa-arrow-down fa-rotate-270 fa-xs"
+                    style="color: rgb(19, 18, 18)"
+                  ></i
+                ></a>
+                <a href="#">Sheet Storage Systems</a>
+                <a href="#">Servicing</a>
+                <a href="#" class="has-submenu"
+                  >Industries We Serve
+                  <i
+                    class="fa-solid fa-arrow-down fa-rotate-270 fa-xs"
+                    style="color: rgb(19, 18, 18)"
+                  ></i
+                ></a>
+              </div>
+              <div class="dropdown-column" id="rack-submenu">
+                <a href="#">Returnable Racks</a>
+                <a href="#">Assembly Racks And Carts</a>
+                <a href="#">Shipping And Storage Racks</a>
+                <a href="#">End-items Racks/Crates</a>
+                <a href="#">Custom Stackable Racks</a>
+                <a href="#">Design engineering</a>
+              </div>
+              <div class="dropdown-column" id="rack-submenu">
+                <a href="#">Custom Baskets/Containers</a>
+                <a href="#">Industrial Storage Containers</a>
+                <a href="#">Custom Industrial Carts</a>
+                <a href="#">Custom Material Handling And Moving Carts</a>
+                <a href="#">WIP</a>
+              </div>
+              <div class="dropdown-column questions" id="questions-column">
+                <img src="./assets/widget-image.png" alt="questions" />
+                <div class="widget-content">
+                  <h3 class="widget-title">Have Questions ?</h3>
+                  <p class="widget-text">
+                    Get in touch with a sales representative
+                  </p>
+                  <button class="contact-btn orange-btn">
+                    Contact Us
+                    <i
+                      class="fa-solid fa-arrow-down fa-rotate-270 fa-2xs"
+                      style="color: rgb(246, 239, 239)"
+                    ></i>
+                  </button>
+                </div>
+              </div>
+            </div>
+          </li>
+        </ul>
+        <button class="contact-btn header-btn">
+          Contact Us
+          <i
+            class="fa-solid fa-arrow-down fa-rotate-270 fa-2xs"
+            style="color: rgb(246, 239, 239)"
+          ></i>
+        </button>
+      </nav>
+    </header>
+    <section>
+      <div class="westminster-section">
+        <div class="westminster-section-content">
+          <h1>Westminster, MD</h1>
+          <div class="breadcrumb">
+            <a href="#">Home</a> <span>&gt;</span> <a href="#">Facilities</a>
+            <span>&gt;</span>
+            <strong>Westminster, MD</strong>
+          </div>
+        </div>
+      </div>
+      <div class="caldera-container">
+        <div class="caldera-section">
+          <h1>About Caldera Westminster Facility</h1>
+          <p>
+            Caldera Westminster Facility, formerly Fairlawn Tool, Inc., is your
+            source for superior metal fabrication services on the East Coast and
+            beyond. Since 1954, we have been serving customers in a <span class="highlight"> variety of
+            industries </span>, including <span class="highlight"> agricultural, construction </span>, hospitality,
+            <span class="highlight"> media/presentation, military and defense, telecommunications,
+            consumer products </span>  and <span class="highlight"> OEM </span>. As an experienced contract manufacturer
+            with a broad range of metal fabrication capabilities, we can provide
+            our customers with a single-source solution that reduces lead times
+            and lowers their overall project costs.
+          </p>
+          <button class="contact-btn">
+            <a href="#"
+              >Learn More
+              <i
+                class="fa-solid fa-arrow-down fa-rotate-270 fa-2xs"
+                style="color: rgb(246, 239, 239)"
+              ></i
+            ></a>
+          </button>
+        </div>
+      </div>
+      <div class="our-capabilities">
+        <h1>Our Capabilities</h1>
+        <div class="cap-texts">
+        <p>
+          With our Maryland location spanning more than 100,000 square feet and
+          over 100 well-trained, highly skilled employees, Caldera Manufacturing
+          Group can offer a diversified selection of unsurpassed metal
+          fabrication services including:
+        </p>
+        <button class="contact-btn">
+          <a href="#" class="view-all">View All Services</a>
+        </button>
+        <div>
+        <div class="capabilities-grid">
+          <div class="capability-card">
+            <div class="icon"><img src="./assets/welding.png" alt="manualwelding"></div>
+            <h3>Manual Welding <i class="fa-solid fa-arrow-down fa-rotate-270 fa-2xs" style="color: rgb(19, 18, 18);"></i></h3>
+          </div>
+          <div class="capability-card">
+            <div class="icon"><img src="./assets/turret.png" alt="turret punching"></div>
+            <h3>Turret Punching <i class="fa-solid fa-arrow-down fa-rotate-270 fa-2xs" style="color: rgb(19, 18, 18);"></i></h3>
+          </div>
+          <div class="capability-card">
+            <div class="icon"><img src="./assets/stamping.png" alt="metal stamping"></div>
+            <h3>Metal Stamping <i class="fa-solid fa-arrow-down fa-rotate-270 fa-2xs" style="color: rgb(19, 18, 18);"></i></h3>
+          </div>
+          <div class="capability-card">
+            <div class="icon"><img src="./assets/tube.png" alt="tube bending"></div>
+            <h3>Tube Bending and Fabrication <i class="fa-solid fa-arrow-down fa-rotate-270 fa-2xs" style="color: rgb(19, 18, 18);"></i></h3>
+          </div>
+          <div class="capability-card">
+            <div class="icon"><img src="./assets/precision.png" alt="precision sheet"></div>
+            <h3>Precision Sheet Metal Fabrication <i class="fa-solid fa-arrow-down fa-rotate-270 fa-2xs" style="color: rgb(19, 18, 18);"></i></h3>
+          </div>
+          <div class="capability-card">
+            <div class="icon"><img src="./assets/bending.png" alt="metal bending"></div>
+            <h3>Metal Bending and Forming <i class="fa-solid fa-arrow-down fa-rotate-270 fa-2xs" style="color: rgb(19, 18, 18);"></i></h3>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section>
+       <div class="quality-focused">
+        <div class="quality-image">
+        <img src="./assets/fairlawn-tool-team-1024x819-1.jpg" alt="team">
+        </div>
+        <div class="quality-text">
+        <h2>We're a Quality Focused Contract Manufacturer</h2>
+         <p>
+      No matter the size or scope of your metal fabrication project, you can count on Caldera Manufacturing Group to exceed your expectations in terms of quality. As an <span class="highlight"> ISO Certified <strong>9001:2015</strong> </span> and AWS Certified Welding contract manufacturer, we make quality the primary focus in everything we do. We also implement the most stringent quality control measures to ensure we complete every project to the highest industry standards.
+        </p>
+        <button class="contact-btn2">
+      <a href="#" class="learn-more">Learn More</a>
+      </button>
+    </div>
+    </div>
+      </div>
+    </section>
+    <section>
+      <div class="cert-section">
+      <div class="cert-content">
+        <h1>Certifications</h1>
+              <div class="cert-texts">
+                <p>
+                    Certified by Systems Certification Body, Caldera Manufacturing Group, formerly Summit Steel, 
+                    is very proud to be an ISO 9001:2015 certified company. We take great pride in exceeding our 
+                    customers’ expectations of quality, on-time delivery, and exceptional service.
+                </p>
+                <button class="contact-btn orange-btn">
+                    <span>View our ISO Certifications</span>
+                </button>
+                </div>
+            </div>
+            </div>
+    </section>
+    <section class="benefit-section">
+    <div class="benefit-container">
+        <div class="benefit-content">
+            <h2>Who Can Benefit from Our Metal Fabrication Services?</h2>
+            
+            <div class="benefit-text">
+                <p>
+                    The “typical” Caldera Manufacturing Group customer is any organization that has a variety of parts requiring fabrication for their finished products. We specialize in medium-to-large orders. We also make an excellent choice for customers who want all their 
+                    <span class="highlight">metal fabrication services performed under one roof</span> 
+                    as a way to reduce project completion times and minimize costs. We are committed to being much more than just another metal fabrication solutions provider. Our goal is to serve as a direct extension of our customers’ success.
+                </p>
+            </div>
+        </div>
+    </div>
+</section>
+<section class="contact-section">
+    <div class="contact-container">
+        <div class="contact-content">
+            <div class="contact-logo">
+                <img src="./assets/logoimg.png" 
+                     alt="Caldera Manufacturing Group" 
+                     class="logo-img">
+                     <h2> GET IN TOUCH</h2>
+            </div>
+            <h1>Contact Us to Learn More Today!</h1>
+            
+            <p>
+                If you would like to learn more about the many ways in which Caldera Manufacturing Group can meet all your metal fabrication requirements, contact us today. We will also be happy to provide a no-obligation quote for any of our metal fabrication services. We look forward to helping you.
+            </p>
+            
+            <button class="contact-btn2">
+                <span>Contact Us <span class="arrow">→</span></span>
+            </button>
+        </div>
+    </div>
+</section>
+<footer class="footer">
+    <div class="footer-container">
+        <!-- Left Column -->
+        <div class="footer-col">
+            <div class="caldera-logo">
+                <img src="./assets/caldera logo.png" 
+                     alt="Caldera Manufacturing Group" 
+                     class="footer-logo">
+            </div>
+            
+            <div class="social-links">
+                <a href="#" class="social-btn">
+                    <i class="fa-brands fa-linkedin-in fa-lg" style="color: rgb(245, 237, 237);"></i>
+                </a>
+                <a href="#" class="social-btn">
+                    <i class="fa-brands fa-facebook-f fa-lg" style="color: rgb(245, 237, 237);"></i>
+                </a>
+            </div>
+        </div>
+        
+        <!-- Middle Column -->
+        <div class="footer-col">
+            <h4 class="footer-heading">Get In Touch With Us</h4>
+            <p class="footer-address">
+               <i class="fa-solid fa-location-dot" style="color: rgb(255, 104, 0);"></i> 1005 Patriot Parkway
+                Reading, PA 19605.
+                <br><a href="#" class="footer-link1">Get Directions →</a>
+            </p>
+            
+            <p class="footer-phone">
+                <a href="tel:6109211119" class="footer-link">
+                   <i class="fa-solid fa-phone fa-lg" style="color: rgb(255, 104, 0);"></i> 610-921-1119
+                </a>
+            </p>
+            <p class="footer-phone">
+                <a href="tel:6109213251" class="footer-link">
+                     <i class="fa-solid fa-phone fa-lg" style="color: rgb(255, 104, 0);"></i> 610-921-3251
+                </a>
+            </p>
+            <p class="footer-email">
+                <a href="mailto:Sales@calderamfg.com" class="footer-link">
+                  <i class="fa-solid fa-envelope fa-lg" style="color: rgb(255, 104, 0);"></i> Sales@calderamfg.com
+                </a>
+            </p>
+        </div>
+        
+        <!-- Right Column -->
+        <div class="footer-col">
+            <h4 class="footer-heading">Quick Links</h4>
+            <ul class="footer-links">
+                <li><a href="#" class="footer-link">Contract Manufacturing Services</a></li>
+                <li><a href="#" class="footer-link">Industries</a></li>
+                <li><a href="#" class="footer-link">About Caldera</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-col">
+            <ul class="footer-links edge">
+                <li><a href="#" class="footer-link">Facilities</a></li>
+                <li><a href="#" class="footer-link">Resources</a></li>
+                <li><a href="#" class="footer-link">Storage Solutions</a></li>
+                <li><a href="#" class="footer-link">Contact Us</a></li>
+            </ul>
+        </div>
+        
+        <!-- Accessibility & Footer Links -->
+        <div class="footer-bottom">
+           <div class="accessibility-icon">
+              <img src="./assets/access.png" alt="accessibility" class="accessibility-img">
+            </div>
+            <div class="footer-links-bottom">
+                <a href="#" class="footer-link">Site Credits</a> |
+                <a href="#" class="footer-link">Sitemap</a> |
+                <a href="#" class="footer-link">Privacy Policy</a>
+            </div>
+            
+            <div class="footer-copyright">
+                Copyright 2026. All Rights Reserved.
+            </div>
+            
+            <div class="top-button">
+                <a href="#top" class="top-link"><img src="./assets/toplogo.png" alt="top logo"></a>
+            </div>
+        </div>
+    </div>
+</footer>
+  </body>
+</html>
