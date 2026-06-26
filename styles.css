@@ -6,14 +6,15 @@
   --light-orange: rgb(255, 104, 0);
 }
 
-body {
-  font-family: Roboto, sans-serif;
-}
-
 * {
   margin: 0;
   padding: 0;
   box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Roboto, sans-serif;
 }
 
 header {
@@ -431,7 +432,7 @@ header {
 
 .caldera-container {
   background-color: #e4f0fb;
-  min-height: 50vh;
+  min-height: 30vh;
 }
 
 .caldera-section {
@@ -758,7 +759,7 @@ header {
   display: flex;
   flex-direction: column;
   margin-left: 20px;
-  max-width: 6550px;
+  max-width: 650px;
   text-align: left;
 }
 
@@ -925,11 +926,6 @@ header {
     grid-column: 2;
   }
 
-  .nav-menu {
-    flex-wrap: wrap;
-    justify-content: center;
-  }
-
   .logo-container img {
     width: 150px;
     margin-top: 10px;
@@ -971,5 +967,265 @@ header {
 
   .dropdown-menu1::after {
     left: 0%;
+  }
+
+  .dropdown-menu {
+    grid-template-columns: 1fr;
+    min-width: 100px;
+    max-width: 50vw;
+    left: 220%;
+    padding: 10px 10px;
+    max-height: 400px;
+    overflow-y: auto;
+    text-align: left;
+  }
+
+  .dropdown-menu1 {
+    grid-template-columns: 1fr;
+    min-width: 100px;
+    left: 100%;
+    max-height: 400px;
+    overflow-y: auto;
+    padding: 10px 10px;
+    text-align: left;
+  }
+
+  .dropdown-menu2 {
+    padding: 5px 10px;
+    text-align: left;
+  }
+
+  .dropdown-column a {
+    padding: 10px 10px;
+  }
+
+  .dropdown-menu3 {
+    min-width: 350px;
+    grid-template-columns: 1fr;
+    left: 50%;
+    max-height: 200px;
+    overflow-y: auto;
+    padding: 0;
+    margin: 0;
+    transition: all 0.5s ease;
+  }
+}
+
+@media (max-width: 1024px) {
+  .main-nav {
+    display: none;
+  }
+
+  .logo-container {
+    flex: 0 0 auto;
+  }
+
+  .search {
+    flex: 1;
+    display: flex;
+    width: 100%;
+    justify-content: flex-end;
+  }
+
+  .search-wrapper,
+  .call-action {
+    display: none;
+  }
+
+  .bars {
+    display: block !important;
+    width: auto;
+    margin-top: 20px;
+    margin-right: 20px;
+  }
+
+  .bars-btn {
+    width: 42px;
+    height: 42px;
+  }
+
+  .header-btn {
+    display: none;
+  }
+
+  .top-section {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    gap: 0px;
+  }
+
+  .footer-container {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .footer-bottom {
+    grid-column: 1 / -1;
+  }
+
+  .westminster-section {
+    padding: 25px 0 15px;
+  }
+
+  .westminster-section-content {
+    padding: 0 10px;
+    margin: 0 0 0 20px;
+  }
+
+  .westminster-section-content h1 {
+    font-size: 30px;
+  }
+
+  .quality-focused {
+    gap: 50px;
+  }
+}
+
+@media (max-width: 768px) {
+  .capabilities-grid {
+    grid-template-columns: repeat(1, minmax(450px, 600px));
+  }
+
+  .capability-card:nth-child(5) {
+    grid-column: 1;
+  }
+
+  .capability-card:nth-child(6) {
+    grid-column: 1;
+  }
+
+  .quality-focused {
+    grid-template-columns: 1fr;
+  }
+
+  .footer-container {
+    grid-template-columns: repeat(1, 1fr);
+  }
+
+  .edge {
+    margin-left: 5px;
+  }
+
+  .accessibility-img {
+    width: 35px;
+    height: 32px;
+  }
+
+  .top-button {
+    display: none;
+  }
+
+  .footer-bottom {
+    margin-top: 10px;
+    gap: 15px;
+  }
+}
+
+@media (max-width: 512px) {
+  .capabilities-grid {
+    grid-template-columns: repeat(1, minmax(250px, 400px));
+  }
+
+  .westminster-section-content h1 {
+    font-size: 25px;
+  }
+
+  .westminster-section-content .breadcrumb strong {
+    padding: 5px;
+    font-size: 17px;
+  }
+
+  .breadcrumb a {
+    padding: 5px;
+    font-size: 17px;
+  }
+}
+
+@media (max-width: 385px) {
+  .cert-section h1,
+  .caldera-section h1,
+  .our-capabilities h1,
+  .quality-text h2,
+  .benefit-section h2,
+  .contact-content h1 {
+    font-size: 25px;
+  }
+
+  .contact-logo h2 {
+    font-size: 16px;
+  }
+
+  .footer-links-bottom a {
+    font-size: 12px;
+  }
+
+  .footer-copyright {
+    font-size: 14px;
+  }
+
+  .caldera-logo img {
+    width: 200px;
+  }
+
+  .benefit-text p,
+  .cert-texts p,
+  .quality-text p,
+  .cap-texts p,
+  .caldera-section p,
+  .contact-content p {
+    font-size: 15px;
+    flex-wrap: wrap;
+  }
+
+  .benefit-container {
+    text-align: center;
+  }
+
+  .benefit-content {
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .benefit-text {
+    width: 100%;
+    min-width: 0;
+  }
+
+  .contact-btn {
+    width: 170px;
+    height: 35px;
+    padding: 0px 0px;
+  }
+
+  .contact-btn a {
+    font-size: 13px;
+  }
+
+  .cert-btn span {
+    font-size: 13px;
+  }
+
+  .contact-btn2 a {
+    font-size: 13px;
+  }
+
+  .contact-btn2 {
+    width: 115px;
+    height: 35px;
+    padding: 0px 0px;
+  }
+
+  .breadcrumb a {
+    font-size: 10px;
+  }
+
+  .westminster-section-content h1 {
+    font-size: 15px;
+  }
+
+  .westminster-section-content .breadcrumb strong {
+    font-size: 13px;
   }
 }
